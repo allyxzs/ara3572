@@ -1,0 +1,10 @@
+name: ara3572
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Color & White Balance Storage Estimator — estimates cards and backups for color frames: gigabytes, per-card load and archive total (ARA 3572, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3572:
+    main: src/main.cr
