@@ -1,0 +1,33 @@
+{
+ "n": 3572,
+ "name": "Color & White Balance Storage Estimator",
+ "function": "estimates cards and backups for color frames: gigabytes, per-card load and archive total",
+ "palette": "#e879f9",
+ "layout": "dial",
+ "port": 35720,
+ "defaults": [
+  100.0,
+  30.0,
+  2.0,
+  2.0
+ ],
+ "result": [
+  3.0,
+  1.5,
+  2133.33,
+  9.0
+ ],
+ "inputs": [
+  "Frames / photos",
+  "MB per frame",
+  "Cards",
+  "Backup copies"
+ ],
+ "outputs": [
+  "Total size (GB)",
+  "GB per card",
+  "Frames per 64 GB card",
+  "Archive total with backups (GB)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"10\" stroke-dasharray=\"28 10\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"#e879f9\"/></svg>"
+}
